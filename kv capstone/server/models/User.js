@@ -57,6 +57,7 @@ UserSchema.pre('save', async function (next) {
   }
 });
 
+
 // ─── Instance Method: Compare plain password with hashed ──────────────────
 UserSchema.methods.matchPassword = async function (enteredPassword) {
   return await bcrypt.compare(enteredPassword, this.password);
